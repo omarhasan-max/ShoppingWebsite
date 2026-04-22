@@ -1,0 +1,24 @@
+# robots.txt - Grooming Pro Website
+# Allow all search engine crawlers
+
+User-agent: *
+Allow: /
+Allow: /index.html
+Allow: /products.html
+Allow: /product-detail.html
+Allow: /about.html
+Allow: /contact.html
+Allow: /css/
+Allow: /js/
+Allow: /data/
+
+# Disallow private/admin areas (none for this static site)
+
+# Sitemap location
+Sitemap: https://groomingpro.com/sitemap.xml
+
+# Crawl delay (in seconds) - be respectful
+Crawl-delay: 1
+
+# Request rate
+Request-rate: 30/1m
